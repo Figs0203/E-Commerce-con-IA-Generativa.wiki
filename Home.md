@@ -53,3 +53,23 @@ The application is designed to serve two primary user groups:
    - E-commerce managers seeking productivity tools
 
 The system eliminates manual effort by automatically generating product titles, descriptions, tags, categories, and price suggestions from uploaded images. It enables both groups to publish products quickly and professionally, reducing time-to-market and improving listing quality with minimal input.
+
+### 1.4 Needs (Without AI for MVP)
+
+The initial version of the application will not include AI-powered features. Instead, it will focus on delivering a lightweight, easy-to-use interface for creating and publishing product listings manually but efficiently.
+
+The MVP will offer the following features:
+
+- **Product Listing Form**: A clean and guided interface to manually enter product titles, descriptions, price, and category.
+- **Image Upload**: Users can upload one or more images to visually represent their products.
+- **Basic Templates**: Optional templates or suggestions for description structure to assist first-time sellers in formatting product details.
+- **Preview Mode**: Ability to preview the listing before publishing, ensuring consistency and professionalism.
+- **Web-Based Access**: Fully responsive web app accessible from mobile and desktop browsers.
+
+This version is aimed at validating the following assumptions:
+
+- Users will benefit from a simplified, distraction-free listing process.
+- First-time sellers are willing to manually input data if guided intuitively.
+- There is demand for a basic publishing tool, even without AI automation.
+
+The feedback collected during the MVP phase will help refine future iterations and prioritize the development of AI-powered listing automation in subsequent releases.
