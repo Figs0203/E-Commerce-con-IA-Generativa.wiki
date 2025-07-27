@@ -84,7 +84,11 @@ To assess whether the MVP is fulfilling its purpose, we define the following key
 - Target: ≥ 30% adoption.
 
 - **Image upload efficiency:** Measures how long it takes, on average, to upload each image during the listing process.
--Target: ≤ 2 seconds per image on stable connections.
+- Target: ≤ 2 seconds per image on stable connections.
+
+- **Image upload capacity** – Ensures that users can upload a sufficient number of product images without issues.  
+- Target: The system must support at least **20 images per listing** without failure or slowdown.
+
 
 Feedback collected during the MVP phase will guide future improvements and help prioritize the introduction of AI-powered features.
 
