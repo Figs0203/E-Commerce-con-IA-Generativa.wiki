@@ -122,3 +122,32 @@ HP Pavilion 15” Laptop – 8GB RAM, 256GB SSD. Fully functional with good scre
 ---
 
 These quick transformations show how AI can help sellers create clearer, more professional listings—boosting buyer trust and improving conversions.
+
+1.5. Product
+
+1.51 Comparison with Existing Applications
+
+The core value proposition of our project lies in its integration of generative AI to automate the product listing process from a single image. While many established e-commerce platforms (such as Shopify, Etsy, or Facebook Marketplace) allow users to list products, they require manual input of product information—title, description, category, and tags. This process can be time-consuming and especially intimidating for first-time sellers.
+
+There are also some emerging AI tools like CopyMonkey or Jasper AI that assist in generating product descriptions, but these are typically external services that must be used separately from the selling platform. Users must still upload images and manually copy-paste AI-generated content back into their listings.
+
+Our system stands out by fully integrating the generative AI pipeline into the product listing workflow. By simply uploading an image:
+
+The system automatically generates a complete product listing (title, description, tags, and category).
+
+Users do not need to write any descriptions or understand SEO principles.
+
+Listings become uniform, professional, and optimized with minimal input.
+
+Compared to existing applications, our platform provides a seamless, all-in-one solution that reduces friction, accelerates listing creation, and lowers the entry barrier to e-commerce for inexperienced sellers.
+
+1.52 “About” Page Description
+About the Project
+
+Our platform reimagines how people sell online. Built with the power of generative AI, it transforms a single product image into a fully written, categorized, and formatted product listing—no writing skills or marketing experience required.
+
+Whether you're a first-time seller or managing hundreds of items, our goal is to make e-commerce faster, simpler, and more accessible. By automating the tedious parts of online selling, we help you focus on what matters most: your products.
+
+This project was born from a simple idea: selling online shouldn't be complicated. Through intelligent automation, we're helping individuals, artisans, and businesses reach their audience with ease and confidence.
+
+Welcome to the future of product publishing.
