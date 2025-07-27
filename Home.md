@@ -76,7 +76,7 @@ This version is aimed at validating the following assumptions:
 
 The feedback collected during the MVP phase will help refine future iterations and prioritize the development of AI-powered listing automation in subsequent releases.
 
-#### Bad vs Improved Product Listings (AI-Enhanced)
+#### Bad vs Improved Product Listings (AI-Enhanced):
 
 To highlight the value of our platform, here are brief examples of poorly written product listings and their improved versions using AI.
 
