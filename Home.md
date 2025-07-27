@@ -74,6 +74,20 @@ This version is aimed at validating the following assumptions:
 - First-time sellers are willing to manually input data if guided intuitively.
 - There is demand for a basic publishing tool, even without AI automation.
 
+#### MVP Evaluation: KPIs
+To assess whether the MVP is fulfilling its purpose, we define the following key performance indicators (KPIs):
+
+- **Average time per listing:** Measures how quickly users complete a product listing through the guided interface.
+- Target: ≤ 5 minutes.
+
+- **Suggestion acceptance rate:** Indicates how often users adopt template-based description suggestions.
+- Target: ≥ 30% adoption.
+
+- **Image upload efficiency:** Measures how long it takes, on average, to upload each image during the listing process.
+-Target: ≤ 2 seconds per image on stable connections.
+
+Feedback collected during the MVP phase will guide future improvements and help prioritize the introduction of AI-powered features.
+
 The feedback collected during the MVP phase will help refine future iterations and prioritize the development of AI-powered listing automation in subsequent releases.
 
 #### Bad vs Improved Product Listings (AI-Enhanced):
