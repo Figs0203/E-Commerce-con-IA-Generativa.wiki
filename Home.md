@@ -159,9 +159,9 @@ Our platform reimagines how people sell online. Built with the power of **genera
 
 Whether you're:
 
-- 🧑‍🎨 A **first-time seller**
-- 🛍️ A **small entrepreneur**
-- 📦 Or managing **hundreds of products**
+- A **first-time seller**
+- A **small entrepreneur**
+- Or managing **hundreds of products**
 
 Our goal is to make **e-commerce faster, simpler, and more accessible**.
 
@@ -172,4 +172,3 @@ This project was born from a simple idea:
 
 Through intelligent automation, we're helping individuals, artisans, and businesses **reach their audience with ease and confidence**.
 
-**Welcome to the future of product publishing.**
