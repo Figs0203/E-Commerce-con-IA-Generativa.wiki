@@ -54,7 +54,9 @@ The application is designed to serve two primary user groups:
 
 The system eliminates manual effort by automatically generating product titles, descriptions, tags, categories, and price suggestions from uploaded images. It enables both groups to publish products quickly and professionally, reducing time-to-market and improving listing quality with minimal input.
 
-### 1.4 Needs (Without AI for MVP)
+### 1.4 Needs
+
+#### Solution Overview (Without AI for MVP):
 
 The initial version of the application will not include AI-powered features. Instead, it will focus on delivering a lightweight, easy-to-use interface for creating and publishing product listings manually but efficiently.
 
@@ -73,3 +75,32 @@ This version is aimed at validating the following assumptions:
 - There is demand for a basic publishing tool, even without AI automation.
 
 The feedback collected during the MVP phase will help refine future iterations and prioritize the development of AI-powered listing automation in subsequent releases.
+
+#### Bad vs Improved Product Listings (AI-Enhanced)
+
+To highlight the value of our platform, here are brief examples of poorly written product listings and their improved versions using AI.
+
+---
+
+**❌ Original:**  
+Nice phone. Used. Some scratches. Works fine.  
+**✅ Improved:**  
+Samsung Galaxy S10 – 128GB – Prism Black (Unlocked). In good condition with minor scratches. Fully functional, unlocked, and includes charger.
+
+---
+
+**❌ Original:**  
+Shoes are gud, size 10 but maybe fits 9.5 too. not wore a lot  
+**✅ Improved:**  
+Nike Air Max 270 – Men’s Size 10. Lightly worn, clean, and comfortable fit for US 10 or 9.5. Ships in original box.
+
+---
+
+**❌ Original:**  
+LAPTOP FOR SALE WORKS!!! NO RETURNS. SCREEN GOOD BATTERY OK  
+**✅ Improved:**  
+HP Pavilion 15” Laptop – 8GB RAM, 256GB SSD. Fully functional with good screen and battery. Windows 11 installed. Charger included.
+
+---
+
+These quick transformations show how AI can help sellers create clearer, more professional listings—boosting buyer trust and improving conversions.
