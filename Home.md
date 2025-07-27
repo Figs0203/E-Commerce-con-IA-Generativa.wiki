@@ -123,31 +123,53 @@ HP Pavilion 15” Laptop – 8GB RAM, 256GB SSD. Fully functional with good scre
 
 These quick transformations show how AI can help sellers create clearer, more professional listings—boosting buyer trust and improving conversions.
 
-1.5. Product
+## 1.5 Product
 
-1.51 Comparison with Existing Applications
+### 1.51 Comparison with Existing Applications
 
-The core value proposition of our project lies in its integration of generative AI to automate the product listing process from a single image. While many established e-commerce platforms (such as Shopify, Etsy, or Facebook Marketplace) allow users to list products, they require manual input of product information—title, description, category, and tags. This process can be time-consuming and especially intimidating for first-time sellers.
+The core value proposition of our project lies in its integration of **generative AI** to automate the product listing process from a single image.
 
-There are also some emerging AI tools like CopyMonkey or Jasper AI that assist in generating product descriptions, but these are typically external services that must be used separately from the selling platform. Users must still upload images and manually copy-paste AI-generated content back into their listings.
+While many established e-commerce platforms such as **Shopify**, **Etsy**, or **Facebook Marketplace** allow users to list products, they require **manual input** of product information like title, description, category, and tags. This process can be:
 
-Our system stands out by fully integrating the generative AI pipeline into the product listing workflow. By simply uploading an image:
+- Time-consuming  
+- Prone to inconsistency  
+- Difficult for first-time sellers or non-technical users  
 
-The system automatically generates a complete product listing (title, description, tags, and category).
+Some AI-powered tools like **CopyMonkey** or **Jasper AI** assist in generating product descriptions, but they operate as **external services**. Sellers still need to:
 
-Users do not need to write any descriptions or understand SEO principles.
+- Upload product data manually to their chosen platform  
+- Use copy-paste workflows between tools  
+- Have some understanding of SEO and content formatting  
 
-Listings become uniform, professional, and optimized with minimal input.
+Our system stands out by offering a **fully integrated, end-to-end solution**. Users only need to **upload an image**, and the platform will:
 
-Compared to existing applications, our platform provides a seamless, all-in-one solution that reduces friction, accelerates listing creation, and lowers the entry barrier to e-commerce for inexperienced sellers.
+- 🔹 **Automatically generate** the title, description, tags, and category  
+- 🔹 **Eliminate the need** for writing or formatting  
+- 🔹 **Produce clean, uniform listings** with minimal effort  
 
-1.52 “About” Page Description
-About the Project
+Compared to existing applications, our platform provides a **frictionless, AI-driven workflow** that lowers the entry barrier for e-commerce and significantly improves efficiency—especially for sellers managing large inventories.
 
-Our platform reimagines how people sell online. Built with the power of generative AI, it transforms a single product image into a fully written, categorized, and formatted product listing—no writing skills or marketing experience required.
+---
 
-Whether you're a first-time seller or managing hundreds of items, our goal is to make e-commerce faster, simpler, and more accessible. By automating the tedious parts of online selling, we help you focus on what matters most: your products.
+### 1.52 About the Project
 
-This project was born from a simple idea: selling online shouldn't be complicated. Through intelligent automation, we're helping individuals, artisans, and businesses reach their audience with ease and confidence.
+> **About the Project**
 
-Welcome to the future of product publishing.
+Our platform reimagines how people sell online. Built with the power of **generative AI**, it transforms a **single product image** into a **fully written, categorized, and formatted product listing**—no writing skills or marketing experience required.
+
+Whether you're:
+
+- 🧑‍🎨 A **first-time seller**
+- 🛍️ A **small entrepreneur**
+- 📦 Or managing **hundreds of products**
+
+Our goal is to make **e-commerce faster, simpler, and more accessible**.
+
+By **automating the tedious parts** of online selling, we help users focus on what matters most: **their products**.
+
+This project was born from a simple idea:  
+> **Selling online shouldn't be complicated.**
+
+Through intelligent automation, we're helping individuals, artisans, and businesses **reach their audience with ease and confidence**.
+
+**Welcome to the future of product publishing.**
