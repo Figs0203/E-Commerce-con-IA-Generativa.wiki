@@ -1,9 +1,12 @@
 # Weekly #1
 
 ## Juan Andrés Young
-- **What did you achieve last week?**  
+- **What did you achieve last week?**
+  I searched and socialized with the group what are our target groups. Togther we found the ones that are in the wiki
 - **Are you having any issues?**  
+  Not really
 - **What are you going to do this week?**  
+  We will do a test whith the OpenAI API(we are still in the problem phase, but for us is important to now that at least the core of the project works)
 
 ## Samuel Llano
 - **What did you achieve last week?**  
