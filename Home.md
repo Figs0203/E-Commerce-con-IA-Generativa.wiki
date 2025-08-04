@@ -1,5 +1,6 @@
 # E-Commerce con IA Generativa
-
+# Vision Board
+[VisionBoard]()
 # 1. Introduction
 
 ## 1.1 Purpose
