@@ -1,6 +1,6 @@
 # E-Commerce con IA Generativa
 # Vision Board
-[VisionBoard]()
+[VisionBoard](https://eafit-my.sharepoint.com/:i:/g/personal/jayoungh_eafit_edu_co/EctdMAhjZ4FPjjLvL6tO4wgBHO-8w_muYjHFWwqteRH1hw?e=3cTYuH)
 # 1. Introduction
 
 ## 1.1 Purpose
