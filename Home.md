@@ -168,7 +168,13 @@ Whether you're just starting or managing hundreds of listings, we’re here to h
 
 **Welcome to the future of product publishing.**
 
+---
+
+
 # 2. Product and User Specifications
+
+---
+
 
 ## 2.1 Product Perspective
 
