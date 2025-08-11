@@ -168,7 +168,9 @@ Whether you're just starting or managing hundreds of listings, we’re here to h
 
 **Welcome to the future of product publishing.**
 
-## 1.1 Product Perspective
+# 2. Product and User Specifications
+
+## 2.1 Product Perspective
 
 The proposed e-commerce platform is a **standalone web application** built using **Django** and following **Service-Oriented Architecture (SOA)** principles.  
 It integrates external **AI services via APIs** (such as Hugging Face or OpenAI) to process uploaded images and generate product listing details.  
@@ -188,7 +190,7 @@ It will be **responsive** and accessible through modern desktop and mobile web b
 
 ---
 
-# 2. Product Functions
+## 2.2 Product Functions
 
 Key functionalities of the system include:
 
@@ -205,7 +207,7 @@ Key functionalities of the system include:
 
 ---
 
-## 2.1 User Characteristics
+## 2.3 User Characteristics
 
 The system targets two main user groups:
 
@@ -223,7 +225,7 @@ The platform will be **accessible**, with a clear and simple interface suitable 
 
 ---
 
-## 2.2 Limitations
+## 2.4 Limitations
 
 The MVP will **exclude** certain features to maintain focus on the core AI-assisted listing functionality:
 
