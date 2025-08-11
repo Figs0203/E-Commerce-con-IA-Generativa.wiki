@@ -42,8 +42,11 @@ Continue uploading code and managing github issues
 
 ## Agustín Figueroa
 - **What did you achieve last week?**  
+I continued working on the project's wiki
 - **Are you having any issues?** 
-- **What are you going to do this week?**    
+No
+- **What are you going to do this week?**   
+I will start advancing on the code to accomplish the MVP 
 
 ## Martín Valencia
 - **What did you achieve last week?**  
