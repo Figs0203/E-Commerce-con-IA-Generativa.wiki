@@ -32,8 +32,11 @@ Continue uploading code and managing github issues
 
 ## Juan Andrés Young
 - **What did you achieve last week?**
+I searched more about the problems that this project could have in the e-commerce field and the developing of it.
 - **Are you having any issues?**  
+None, because it's quite simple the context of the project and because we use an API, it's easy to test
 - **What are you going to do this week?**  
+Search about posible problems in the implementations
 
 ## Samuel Llano
 - **What did you achieve last week?**  
@@ -59,8 +62,11 @@ I will start advancing on the code to accomplish the MVP
 
 ## Juan Andrés Young
 - **What did you achieve last week?**
+Testing the GPT API with the team (it worked perfectly)
 - **Are you having any issues?**  
+None
 - **What are you going to do this week?**  
+Progress in some of the requirements of the MVP
 
 ## Samuel Llano
 - **What did you achieve last week?**  
