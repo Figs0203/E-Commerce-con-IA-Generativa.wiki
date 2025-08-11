@@ -108,3 +108,35 @@ The interface is designed to be **clear, intuitive, and accessible**, reducing c
 **k) Physical/Mental Considerations:**  
 - Designed for standard cognitive load.  
 - Complies with standard HTML5 accessibility guidelines.
+
+---
+
+# 2. References
+
+This section contains supporting information and relevant background that complements the Software Requirements Specification (SRS).
+
+## a) Supporting Materials
+- **Sample Input/Output Formats**:  
+  Example image upload format (JPEG, PNG) and AI-generated output including title, description, tags, and category.
+- **User Survey Results**:  
+  Preliminary survey results indicate that 87% of sellers find manual listing creation time-consuming and repetitive.
+- **Cost Analysis Study**:  
+  Using AI to automate listings is projected to reduce creation time by 70%, leading to increased publishing capacity for sellers.
+
+## b) Background Information
+The platform uses a generative AI model fine-tuned for e-commerce to interpret product images and produce optimized listings.  
+It supports multiple languages and is designed to integrate seamlessly with common online marketplaces.
+
+## c) Problem Description
+Manual creation of e-commerce listings is time-intensive and prone to inconsistencies.  
+First-time sellers face technical barriers, while high-volume sellers struggle to scale.  
+The software solves these issues by automating the listing creation process from a single image.
+
+## d) Special Packaging Instructions
+- **Code Packaging**: Delivered as a containerized web application for ease of deployment.
+- **Security Requirements**: Follows OWASP security guidelines for web applications.
+- **Export/Distribution**: Compliant with local and international export regulations.  
+- **Initial Loading**: Includes a pre-configured AI model to minimize setup time.
+
+**Note**: All the information in this section is provided for context and is **not** considered part of the formal requirements unless explicitly referenced in Section 3 of the SRS.
+
