@@ -187,7 +187,7 @@ It will be **responsive** and accessible through modern desktop and mobile web b
 
 ---
 
-# 2 Product Functions
+# 2. Product Functions
 
 Key functionalities of the system include:
 
@@ -239,7 +239,7 @@ The MVP will **exclude** certain features to maintain focus on the core AI-assis
 
 ---
 
-# 3 References
+# 3. References
 
 - **ISO/IEC/IEEE 29148:2011** – Systems and software engineering — Life cycle processes — Requirements engineering.
 - Towards a New Template for the Specification of Requirements in Semi-Structured Natural Language – ResearchGate.  
