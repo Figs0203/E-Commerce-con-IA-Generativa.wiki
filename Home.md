@@ -37,7 +37,7 @@ The proposed system is a web-based e-commerce platform that leverages generative
 
 This initial version will serve as a Minimum Viable Product (MVP) focused on validating the usefulness and usability of the core AI-powered publishing feature.
 
-### 1.3 Target Group
+## 1.3 Target Group
 
 The application is designed to serve two primary user groups:
 
@@ -55,7 +55,7 @@ The application is designed to serve two primary user groups:
 
 The system eliminates manual effort by automatically generating product titles, descriptions, tags, categories, and price suggestions from uploaded images. It enables both groups to publish products quickly and professionally, reducing time-to-market and improving listing quality with minimal input.
 
-### 1.4 Needs
+## 1.4 Needs
 
 #### Solution Overview (Without AI for MVP):
 
@@ -187,7 +187,7 @@ It will be **responsive** and accessible through modern desktop and mobile web b
 
 ---
 
-## 1.2 Product Functions
+# 2 Product Functions
 
 Key functionalities of the system include:
 
@@ -204,7 +204,7 @@ Key functionalities of the system include:
 
 ---
 
-## 1.3 User Characteristics
+## 2.1 User Characteristics
 
 The system targets two main user groups:
 
@@ -222,7 +222,7 @@ The platform will be **accessible**, with a clear and simple interface suitable 
 
 ---
 
-## 1.4 Limitations
+## 2.2 Limitations
 
 The MVP will **exclude** certain features to maintain focus on the core AI-assisted listing functionality:
 
@@ -239,7 +239,7 @@ The MVP will **exclude** certain features to maintain focus on the core AI-assis
 
 ---
 
-## 2. References
+# 3 References
 
 - **ISO/IEC/IEEE 29148:2011** – Systems and software engineering — Life cycle processes — Requirements engineering.
 - Towards a New Template for the Specification of Requirements in Semi-Structured Natural Language – ResearchGate.  
