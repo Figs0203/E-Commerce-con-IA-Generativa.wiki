@@ -11,7 +11,7 @@ The purpose of this project is to develop a web-based e-commerce platform that l
 
 The proposed system is a web-based e-commerce platform that leverages generative artificial intelligence to automate the creation of product listings. Its primary objective is to support users—especially individuals without experience in online sales—by simplifying the process of publishing products. By allowing users to upload a single product image, the system will automatically generate the necessary information (title, description, tags, category), thus eliminating the need for manual data entry or tedious manual upload of hundreds of product's descriptions .
 
-### Core Features
+### 1.21 Core Features
 
 1. **User Management**: The system will include functionality for user registration, authentication, and profile management.
 2. **AI-Based Product Publishing**:
@@ -21,14 +21,14 @@ The proposed system is a web-based e-commerce platform that leverages generative
    - Display of all products in a browsable interface.
    - Product search and filtering by category or keyword.
      
-### Benefits
+### 1.22 Benefits
 
 - Reduces the technical barriers to entry for selling online.
 - Saves time and cognitive effort by automating content generation.
 - Ensures consistency and quality in product listings.
 - Enables users to publish products with a single image.
 
-### Limitations (Out of Scope for MVP)
+### 1.23 Limitations (Out of Scope for MVP)
 
 - No integration with payment gateways (e.g., Stripe, PayPal).
 - No shipping or logistics features.
@@ -58,7 +58,7 @@ The system eliminates manual effort by automatically generating product titles, 
 
 ## 1.4 Needs
 
-#### Solution Overview (Without AI for MVP):
+### 1.41 Solution Overview (Without AI for MVP):
 
 The initial version of the application will not include AI-powered features. Instead, it will focus on delivering a lightweight, easy-to-use interface for creating and publishing product listings manually but efficiently.
 
@@ -76,7 +76,7 @@ This version is aimed at validating the following assumptions:
 - First-time sellers are willing to manually input data if guided intuitively.
 - There is demand for a basic publishing tool, even without AI automation.
 
-#### MVP Evaluation: KPIs
+### 1.42 MVP Evaluation: KPIs
 To assess whether the MVP is fulfilling its purpose, we define the following key performance indicators (KPIs):
 
 - **Average time per listing:** Measures how quickly users complete a product listing through the guided interface.
@@ -96,7 +96,7 @@ Feedback collected during the MVP phase will guide future improvements and help 
 
 The feedback collected during the MVP phase will help refine future iterations and prioritize the development of AI-powered listing automation in subsequent releases.
 
-#### Bad vs Improved Product Listings (AI-Enhanced):
+### 1.43 Bad vs Improved Product Listings (AI-Enhanced):
 
 To highlight the value of our platform, here are brief examples of poorly written product listings and their improved versions using AI.
 
