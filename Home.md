@@ -4,7 +4,8 @@
 # 1. Introduction
 
 ## 1.1 Purpose
-...
+
+The purpose of this project is to develop a web-based e-commerce platform that leverages generative artificial intelligence to simplify and accelerate the process of creating product listings. It aims to assist both first-time and high-volume sellers by automating the generation of key listing elements—such as title, description, tags, and category—from a single uploaded image. By removing the need for manual content creation, the platform reduces technical barriers, saves time, ensures consistency, and empowers users to publish professional-quality product listings quickly and effortlessly.
 
 ## 1.2 Scope
 
