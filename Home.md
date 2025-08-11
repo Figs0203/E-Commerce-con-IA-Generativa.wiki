@@ -166,3 +166,85 @@ Our vision is to **empower sellers with intelligent automation**, reducing barri
 Whether you're just starting or managing hundreds of listings, we’re here to help you sell smarter, faster, and with confidence.
 
 **Welcome to the future of product publishing.**
+
+## 1.1 Product Perspective
+
+The proposed e-commerce platform is a **standalone web application** built using **Django** and following **Service-Oriented Architecture (SOA)** principles.  
+It integrates external **AI services via APIs** (such as Hugging Face or OpenAI) to process uploaded images and generate product listing details.  
+
+The system is not a module of a larger application but can integrate with external tools in the future (e.g., payment gateways, inventory systems).  
+It will be **responsive** and accessible through modern desktop and mobile web browsers.
+
+**Interfaces:**
+- **System Interfaces**: REST API endpoints for AI model communication and internal services.
+- **User Interfaces**: Responsive web pages with forms for product creation, AI-generated suggestions, and product browsing.
+- **Hardware Interfaces**: Runs on standard web hosting infrastructure; no specialized hardware required for end-users.
+- **Software Interfaces**: Connects to AI APIs, image processing libraries, and the database via Django ORM.
+- **Communications Interfaces**: HTTPS protocol for secure client-server communication.
+- **Memory**: Optimized to handle image uploads up to 10 MB per file; server-side caching for AI responses.
+- **Operations**: Users can create, edit, and publish product listings; administrators can manage platform content and user accounts.
+- **Site Adaptation Requirements**: Requires configuration for deployment (database settings, API keys, and hosting environment).
+
+---
+
+## 1.2 Product Functions
+
+Key functionalities of the system include:
+
+1. **User Account Management** – Registration, login, profile management.
+2. **Product Upload** – Upload product images through a web form.
+3. **AI-Generated Listing** – Automatic creation of title, description, tags, category, and suggested price from an image.
+4. **Manual Editing** – Ability to edit AI-generated details before publishing.
+5. **Product Browsing** – Public store view with search and filters.
+6. **Responsive UI** – Accessible on mobile and desktop devices.
+7. **Admin Dashboard** – Manage users, listings, and platform settings.
+8. **Data Storage** – Persist user and product data in the database.
+9. **Preview Feature** – Review listings before publishing.
+10. **Template Suggestions** – Provide optional text templates for manual entries.
+
+---
+
+## 1.3 User Characteristics
+
+The system targets two main user groups:
+
+- **Non-technical users and first-time sellers**:
+  - Limited experience with online platforms or e-commerce.
+  - Minimal or no knowledge of SEO, pricing, or product description writing.
+  - Likely to use mobile devices for uploading and managing products.
+
+- **High-volume sellers**:
+  - Manage large inventories and need fast product listing creation.
+  - May have prior e-commerce experience but want to save time through automation.
+  - Comfortable with basic web tools but prefer minimal manual input.
+
+The platform will be **accessible**, with a clear and simple interface suitable for varying levels of technical expertise.
+
+---
+
+## 1.4 Limitations
+
+The MVP will **exclude** certain features to maintain focus on the core AI-assisted listing functionality:
+
+- **Regulatory Policies**: No compliance with specific e-commerce regulations beyond standard security and privacy measures.
+- **Hardware Limitations**: End-user devices must support modern web browsers; server must handle concurrent image uploads.
+- **Interfaces to Other Applications**: No integration with external marketplaces or payment gateways in the first release.
+- **Parallel Operation**: Not designed for multi-seller simultaneous editing of the same listing.
+- **Audit Functions**: No advanced transaction logs in the MVP.
+- **Control Functions**: Limited to administrative controls for content moderation.
+- **Quality Requirements**: Target uptime ≥ 99% and AI-generated content accuracy ≥ 80% relevance.
+- **Criticality**: Non-critical system; downtime affects usability but not safety.
+- **Security Considerations**: Secure login and encrypted communication; no PCI data handling in MVP.
+- **Physical/Mental Considerations**: Designed for standard cognitive load; no special accommodations for hardware accessibility beyond standard HTML5 compliance.
+
+---
+
+## 2. References
+
+- **ISO/IEC/IEEE 29148:2011** – Systems and software engineering — Life cycle processes — Requirements engineering.
+- Towards a New Template for the Specification of Requirements in Semi-Structured Natural Language – ResearchGate.  
+  [https://www.researchgate.net/publication/339396006_Towards_a_new_template_for_the_specification_of_requirements_in_semi-structured_natural_language](https://www.researchgate.net/publication/339396006_Towards_a_new_template_for_the_specification_of_requirements_in_semi-structured_natural_language)
+- Product Vision Board – E-Commerce with Generative AI. *(internal team resource)*
+- Django Documentation – [https://docs.djangoproject.com/](https://docs.djangoproject.com/)
+- Hugging Face API Documentation – [https://huggingface.co/docs](https://huggingface.co/docs)
+- OpenAI API Documentation – [https://platform.openai.com/docs](https://platform.openai.com/docs)
