@@ -22,7 +22,8 @@ Not really
 Continue uploading code and managing github issues
 
 ## Martín Valencia
-- **What did you achieve last week?**  
+- **What did you achieve last week?**
+I contributed to the project wiki with the needed information.  
 - **Are you having any issues?**  
 Not yet
 - **What are you going to do this week?**  
