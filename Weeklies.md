@@ -24,8 +24,9 @@ Continue uploading code and managing github issues
 ## Martín Valencia
 - **What did you achieve last week?**  
 - **Are you having any issues?**  
+Not yet
 - **What are you going to do this week?**  
-
+I’m going to review the requirements and polish the details of the MVP.
 ---
 
 # Weekly #2
@@ -53,9 +54,11 @@ I will start advancing on the code to accomplish the MVP
 
 ## Martín Valencia
 - **What did you achieve last week?**  
-- **Are you having any issues?**  
+Defined the MVP’s key requirements and features clearly to ensure focused development and aligned team expectations.
+- **Are you having any issues?** 
+Not yet 
 - **What are you going to do this week?**  
-
+I’m going to look for tools that allow us to use advanced AI, which our project needs.
 ---
 
 # Weekly #3
@@ -80,5 +83,9 @@ Progress in some of the requirements of the MVP
 
 ## Martín Valencia
 - **What did you achieve last week?**  
+This week, I reviewed and obtained the API keys needed to enable their usage.
 - **Are you having any issues?**  
+This week, I faced some minor issues accessing the account where the keys and tokens are stored.
 - **What are you going to do this week?**  
+I’m going to work on the essential views and models.
+
