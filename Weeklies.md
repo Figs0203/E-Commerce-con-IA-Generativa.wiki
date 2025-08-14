@@ -8,10 +8,15 @@
 - **What are you going to do this week?**  
   We will do a test whith the OpenAI API(we are still in the problem phase, but for us is important to now that at least the core of the project works)
 
-## Samuel Llano
+## Samuel Llano Madrigal
 - **What did you achieve last week?**  
+- Contributed with conceptual ideas for the general scope and objectives of the project.  
+- Helped define and write the "About" section of the project wiki.  
 - **Are you having any issues?**  
-- **What are you going to do this week?**  
+- None at the moment.
+**What are you going to do this week?**  
+- Continue adding conceptual input for core features.  
+- Collaborate in improving the organization of the wiki  
 
 ## Agustín Figueroa
 - **What did you achieve last week?**  
@@ -40,10 +45,14 @@ None, because it's quite simple the context of the project and because we use an
 - **What are you going to do this week?**  
 Search about posible problems in the implementations
 
-## Samuel Llano
+## Samuel Llano Madrigal 
 - **What did you achieve last week?**  
+- Reviewed the wiki to identify errors, inconsistencies, and missing details.  
 - **Are you having any issues?**  
+- None at the moment.
 - **What are you going to do this week?**  
+- Continue refining the wiki content.  
+- Support the team in defining the structure of upcoming sections.  
 
 ## Agustín Figueroa
 - **What did you achieve last week?**  
@@ -72,10 +81,15 @@ None
 - **What are you going to do this week?**  
 Progress in some of the requirements of the MVP
 
-## Samuel Llano
+## Samuel Llano Madrigal 
 - **What did you achieve last week?**  
+- Participated in defining and detailing the functional and non-functional requirements of the project.  
+- Contributed to the prioritization of features for the first development phase.  
 - **Are you having any issues?**  
+- None so far.
 - **What are you going to do this week?**  
+- Assist in reviewing requirement documentation.  
+- Provide feedback on the feasibility of proposed features
 
 ## Agustín Figueroa
 - **What did you achieve last week?**  
