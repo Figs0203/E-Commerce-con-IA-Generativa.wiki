@@ -14,7 +14,7 @@
 - Helped define and write the "About" section of the project wiki.  
 - **Are you having any issues?**  
 - None at the moment.
-**What are you going to do this week?**  
+- **What are you going to do this week?**  
 - Continue adding conceptual input for core features.  
 - Collaborate in improving the organization of the wiki  
 
