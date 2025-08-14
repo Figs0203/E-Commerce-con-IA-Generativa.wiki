@@ -14,8 +14,7 @@
 - Helped define and write the "About" section of the project wiki.  
 - **Are you having any issues?**  
 - None at the moment.
-- **What are you going to do this week?**  
-- Continue adding conceptual input for core features.  
+- **What are you going to do this week?**    
 - Collaborate in improving the organization of the wiki  
 
 ## Agustín Figueroa
@@ -50,8 +49,7 @@ Search about posible problems in the implementations
 - Reviewed the wiki to identify errors, inconsistencies, and missing details.  
 - **Are you having any issues?**  
 - None at the moment.
-- **What are you going to do this week?**  
-- Continue refining the wiki content.  
+- **What are you going to do this week?**   
 - Support the team in defining the structure of upcoming sections.  
 
 ## Agustín Figueroa
@@ -83,8 +81,7 @@ Progress in some of the requirements of the MVP
 
 ## Samuel Llano Madrigal 
 - **What did you achieve last week?**  
-- Participated in defining and detailing the functional and non-functional requirements of the project.  
-- Contributed to the prioritization of features for the first development phase.  
+- Participated in defining and detailing the functional and non-functional requirements of the project.    
 - **Are you having any issues?**  
 - None so far.
 - **What are you going to do this week?**  
