@@ -79,8 +79,11 @@ Progress in some of the requirements of the MVP
 
 ## Agustín Figueroa
 - **What did you achieve last week?**  
+I upgraded code to the project, implemented views, database functions, etc
 - **Are you having any issues?** 
+Nothing that hasn't been solved
 - **What are you going to do this week?**    
+Continue working on the project's code
 
 ## Martín Valencia
 - **What did you achieve last week?**  
