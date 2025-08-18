@@ -104,3 +104,55 @@ This week, I faced some minor issues accessing the account where the keys and to
 - **What are you going to do this week?**  
 I’m going to work on the essential views and models.
 
+# 🌀 Sprint Retrospective – Sprint 1
+
+## ✅ What went well
+- **Wiki & Documentation**  
+  - The team delivered a comprehensive wiki covering purpose, scope, benefits, limitations, and detailed requirements.  
+  - Samuel and Martín contributed with conceptual ideas and structuring, ensuring clarity and alignment.  
+
+- **Requirements & Scope**  
+  - The MVP was clearly defined, including both functional and non-functional requirements.  
+  - Clear metrics/KPIs were established to validate the prototype (time per listing, image upload efficiency, etc.).  
+
+- **Technical Progress**  
+  - Agustín kicked off the Django codebase and implemented views and database functions.  
+  - A **functional Django prototype** is already in place, enabling further integrations.  
+  - Juan and the team successfully tested the GPT API, validating the feasibility of the solution’s core.  
+  - Martín acquired and configured the necessary API keys.  
+
+- **Team Collaboration**  
+  - Roles were well distributed: some focused on conceptualization/documentation, others on coding.  
+  - GitHub workflow (issues, pushes, etc.) started in an organized manner.  
+
+---
+
+## What could be improved
+- **Balance between documentation and coding** – While the wiki is complete, a lot of effort was spent on documentation compared to prototype development.  
+- **Technical communication** – Some experiments and code progress (e.g., API tests, Django implementation) were not documented in the wiki.  
+- **External dependencies** – Small delays occurred due to API access and key setup.  
+
+---
+
+## Action Items for Next Sprint
+1. **Consolidate the Django prototype**  
+   - Improve views and models.  
+   - Implement manual image upload and listing creation (MVP without AI).  
+
+2. **Integrate the AI API (initial stage)**  
+   - Build a basic endpoint that accepts an image and generates a draft title or description.  
+
+3. **Keep documentation updated**  
+   - Document technical progress in the wiki, not just conceptual aspects.  
+   - Add quick-start guides for running the prototype.  
+
+4. **Review KPIs early**  
+   - Start measuring image upload time and listing creation time with the current prototype.  
+
+5. **Improve internal communication**  
+   - Report API key/configuration issues faster to avoid blocking progress.  
+
+---
+
+## Conclusion
+The team achieved the sprint objectives by building solid documentation and starting the Django prototype. GPT integration was validated, and the MVP is already taking shape. The next sprint will focus on accelerating technical progress, integrating AI features, and ensuring the wiki also reflects practical development steps.
