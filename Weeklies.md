@@ -104,9 +104,9 @@ This week, I faced some minor issues accessing the account where the keys and to
 - **What are you going to do this week?**  
 I’m going to work on the essential views and models.
 
-# 🌀 Sprint Retrospective – Sprint 1
+#  Sprint Retrospective – Sprint 1
 
-## ✅ What went well
+##  What went well
 - **Wiki & Documentation**  
   - The team delivered a comprehensive wiki covering purpose, scope, benefits, limitations, and detailed requirements.  
   - Samuel and Martín contributed with conceptual ideas and structuring, ensuring clarity and alignment.  
