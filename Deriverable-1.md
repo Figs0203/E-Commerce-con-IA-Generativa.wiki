@@ -401,3 +401,8 @@ Each requirement is uniquely identified and written to meet the criteria of bein
 **Fit Criterion:** Privacy policy, consent flows, and data management processes are reviewed and found to meet GDPR compliance requirements.  
 
 
+
+
+# Video:
+
+![LINK del video](https://drive.google.com/file/d/1fDusclReNBI_DGAD3HQsRkB_G5OFKrgd/view?usp=sharing)
