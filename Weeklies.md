@@ -156,3 +156,57 @@ I’m going to work on the essential views and models.
 
 ## Conclusion
 The team achieved the sprint objectives by building solid documentation and starting the Django prototype. GPT integration was validated, and the MVP is already taking shape. The next sprint will focus on accelerating technical progress, integrating AI features, and ensuring the wiki also reflects practical development steps.
+
+---
+
+# Weekly #4
+
+## Juan Andrés Young
+- **What did you achieve last week?**
+- **Are you having any issues?**  
+- **What are you going to do this week?**  
+
+## Samuel Llano Madrigal 
+- **What did you achieve last week?**     
+- **Are you having any issues?**  
+- **What are you going to do this week?**  
+
+## Agustín Figueroa
+- **What did you achieve last week?**  
+Last week we worked on the second workshop during class, so that was the main priority
+- **Are you having any issues?** 
+no
+- **What are you going to do this week?**    
+the data model for the project
+
+## Martín Valencia
+- **What did you achieve last week?**  
+- **Are you having any issues?**  
+- **What are you going to do this week?**  
+
+---
+
+# Weekly #5
+
+## Juan Andrés Young
+- **What did you achieve last week?**
+- **Are you having any issues?**  
+- **What are you going to do this week?**  
+
+## Samuel Llano Madrigal 
+- **What did you achieve last week?**     
+- **Are you having any issues?**  
+- **What are you going to do this week?**  
+
+## Agustín Figueroa
+- **What did you achieve last week?**  
+I made the data model for the projet
+- **Are you having any issues?** 
+No
+- **What are you going to do this week?**   
+Search and find how to make the web site visually appealing 
+
+## Martín Valencia
+- **What did you achieve last week?**  
+- **Are you having any issues?**  
+- **What are you going to do this week?**  
