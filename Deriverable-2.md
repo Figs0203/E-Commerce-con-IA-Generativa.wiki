@@ -10,3 +10,6 @@
 
 ## Data models
 ![WhatsApp Image 2025-08-27 at 17 18 42_44bbaf65](https://github.com/user-attachments/assets/c818e34e-4607-4dbe-b40a-c3fa42315c41)
+
+# Links weeklys for deliverable 2
+[Weeklys](https://github.com/Figs0203/E-Commerce-con-IA-Generativa/wiki/Weeklies#weekly-4)
