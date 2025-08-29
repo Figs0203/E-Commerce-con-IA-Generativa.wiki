@@ -197,7 +197,7 @@ I made a base for the deploy diagram
 - **Are you having any issues?**  
 I need more info(we want to search how to do it right) and the diagram depends on the other ones
 - **What are you going to do this week?**  
-I think i need to start to contribute more in the project
+I think i need to start to contribute more in the project and finish the deploy diagram
 
 ## Samuel Llano Madrigal 
 - **What did you achieve last week?**     
