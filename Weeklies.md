@@ -163,8 +163,11 @@ The team achieved the sprint objectives by building solid documentation and star
 
 ## Juan Andrés Young
 - **What did you achieve last week?**
+understanding a lot more about OPENAI API
 - **Are you having any issues?**  
+None
 - **What are you going to do this week?**  
+Start with the diagrams for deliverable 2
 
 ## Samuel Llano Madrigal 
 - **What did you achieve last week?**     
@@ -190,8 +193,11 @@ the data model for the project
 
 ## Juan Andrés Young
 - **What did you achieve last week?**
+I made a base for the deploy diagram
 - **Are you having any issues?**  
+I need more info(we want to search how to do it right) and the diagram depends on the other ones
 - **What are you going to do this week?**  
+I think i need to start to contribute more in the project
 
 ## Samuel Llano Madrigal 
 - **What did you achieve last week?**     
