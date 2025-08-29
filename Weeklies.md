@@ -184,8 +184,11 @@ the data model for the project
 
 ## Martín Valencia
 - **What did you achieve last week?**  
-- **Are you having any issues?**  
+Prioritize doing the workshop so that knowledge can be applied to the project
+- **Are you having any issues?**
+no
 - **What are you going to do this week?**  
+I am going to review what has been done and, based on that, propose how to continue development with the MVP.
 
 ---
 
@@ -214,5 +217,7 @@ Search and find how to make the web site visually appealing
 
 ## Martín Valencia
 - **What did you achieve last week?**  
-- **Are you having any issues?**  
+I managed to analyze what has been done so far and, based on this, propose a set of short-term objectives in order to continue with development and meet deadlines.
+- **Are you having any issues?**  No 
 - **What are you going to do this week?**  
+Develop some of the proposals given to the team for the advancement of the MVP.
