@@ -170,9 +170,12 @@ None
 Start with the diagrams for deliverable 2
 
 ## Samuel Llano Madrigal 
-- **What did you achieve last week?**     
+- **What did you achieve last week?** 
+I made the components diagram for the project    
 - **Are you having any issues?**  
+None
 - **What are you going to do this week?**  
+Start ti develop new functions in the project
 
 ## Agustín Figueroa
 - **What did you achieve last week?**  
@@ -203,9 +206,12 @@ I need more info(we want to search how to do it right) and the diagram depends o
 I think i need to start to contribute more in the project and finish the deploy diagram
 
 ## Samuel Llano Madrigal 
-- **What did you achieve last week?**     
+- **What did you achieve last week?**   
+I created the wishlist function  
 - **Are you having any issues?**  
+Thinking about how to edit the code
 - **What are you going to do this week?**  
+continue to implementing the new function
 
 ## Agustín Figueroa
 - **What did you achieve last week?**  
