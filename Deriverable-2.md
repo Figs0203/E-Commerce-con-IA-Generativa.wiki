@@ -11,6 +11,9 @@
 ## Data models
 ![WhatsApp Image 2025-08-27 at 17 18 42_44bbaf65](https://github.com/user-attachments/assets/c818e34e-4607-4dbe-b40a-c3fa42315c41)
 
+## Pantallazos actualizados
+<img width="1581" height="734" alt="image" src="https://github.com/user-attachments/assets/3e275be1-dce8-4949-8ea6-f259db7d4ebb" />
+
 # Link Actualizado
 [Video](https://youtu.be/4klpL9IfhYs)
 
