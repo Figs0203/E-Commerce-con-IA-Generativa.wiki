@@ -17,5 +17,5 @@
 # Link Actualizado
 [Video](https://youtu.be/4klpL9IfhYs)
 
-# Links weeklys for deliverable 2
+# Links weeklys for deliverable 2 (weeklys page from week #4)
 [Weeklys](https://github.com/Figs0203/E-Commerce-con-IA-Generativa/wiki/Weeklies#weekly-4)
