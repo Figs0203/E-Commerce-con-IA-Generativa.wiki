@@ -227,3 +227,13 @@ I managed to analyze what has been done so far and, based on this, propose a set
 - **Are you having any issues?**  No 
 - **What are you going to do this week?**  
 Develop some of the proposals given to the team for the advancement of the MVP.
+
+# Weekly #6
+
+## Juan Andrés Young
+- **What did you achieve last week?**
+I have been working in the AI API
+- **Are you having any issues?**  
+Yes, i am having some issues trying to deploy the API
+- **What are you going to do this week?**  
+I will talk about this issue with the teacher and see how to solve it
