@@ -15,7 +15,7 @@
 <img width="1581" height="734" alt="image" src="https://github.com/user-attachments/assets/3e275be1-dce8-4949-8ea6-f259db7d4ebb" />
 
 # Link Actualizado
-[Video](https://youtu.be/4klpL9IfhYs)
+[Video](https://youtu.be/YOoLup5sIak)
 
 # Links weeklys for deliverable 2 (weeklys page from week #4)
 [Weeklys](https://github.com/Figs0203/E-Commerce-con-IA-Generativa/wiki/Weeklies-&-Retrospectives#weekly-4)
