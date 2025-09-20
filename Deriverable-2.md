@@ -1,6 +1,11 @@
 # Deliverable 2 - Diagrams
 
 ## 1. Component Diagram
+### Updated version
+<img width="459" height="451" alt="Untitled" src="https://github.com/user-attachments/assets/5ea77ea6-a1d7-4221-ab69-b07f4094c227" />
+
+
+### Old version
 ![test](Link: https://drive.google.com/file/d/1Cguu9PC7phcB65BsBuCrVm4vRH5GOR3F/view?usp=sharing)
 <img width="1211" height="771" alt="components drawio" src="https://github.com/user-attachments/assets/5ed49a44-3d32-4b18-ad83-01a448bf8d81" />
 
