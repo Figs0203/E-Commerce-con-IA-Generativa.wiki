@@ -2,7 +2,7 @@
 
 ## 1. Component Diagram
 ### Updated version
-<img width="459" height="451" alt="Untitled" src="https://github.com/user-attachments/assets/5ea77ea6-a1d7-4221-ab69-b07f4094c227" />
+<img width="559" height="559" alt="Untitled (1)" src="https://github.com/user-attachments/assets/529b414d-9722-4226-954b-738cc705d063" />
 
 
 ### Old version
