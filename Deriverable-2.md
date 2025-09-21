@@ -2,9 +2,8 @@
 
 ## 1. Component Diagram
 ### Updated version
+<img width="1802" height="936" alt="Component Diagram E-commerce AI (2)" src="https://github.com/user-attachments/assets/2ca7c958-8581-43e8-ba7b-f2bb1ea0f286" />
 
-
-<img width="2140" height="782" alt="Component Diagram E-commerce AI (1)" src="https://github.com/user-attachments/assets/2827d698-bf6f-40dc-92cf-51068ce7c7b6" />
 
 
 ### Old version
