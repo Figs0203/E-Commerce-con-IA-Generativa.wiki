@@ -237,3 +237,13 @@ I have been working in the AI API
 Yes, i am having some issues trying to deploy the API
 - **What are you going to do this week?**  
 I will talk about this issue with the teacher and see how to solve it
+
+
+# Weekly #7
+## Juan Andrés Young
+- **What did you achieve last week?**
+I improved and optimized the AI_API connection
+- **Are you having any issues?**  
+No, there is a lot of documentation outhere.
+- **What are you going to do this week?**  
+i will go to the next activity that is the logo and brand roules creation
