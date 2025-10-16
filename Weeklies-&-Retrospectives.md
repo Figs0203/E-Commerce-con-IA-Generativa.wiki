@@ -238,6 +238,16 @@ Yes, i am having some issues trying to deploy the API
 - **What are you going to do this week?**  
 I will talk about this issue with the teacher and see how to solve it
 
+## Martín Valencia
+- **What did you achieve last week?**
+Preparing everything and separating
+ what is necessary to make the products 
+section have its own application at the code level in Django.
+- **Are you having any issues?**  
+A lot of coupling, the other components are very coupled.
+- **What are you going to do this week?**  
+Continue separating the products component
+
 
 # Weekly #7
 ## Juan Andrés Young
@@ -247,3 +257,11 @@ I improved and optimized the AI_API connection
 No, there is a lot of documentation outhere.
 - **What are you going to do this week?**  
 i will go to the next activity that is the logo and brand roules creation
+
+## Martin Valencia
+- **What did you achieve last week?**
+Still Working on making products its own app
+- **Are you having any issues?**  
+More communication regarding which items correspond to which application
+- **What are you going to do this week?**  
+Work on separating this app product as its own component.
