@@ -8,8 +8,6 @@
 
 ## Data Model
 
-### Component Diagram
-
 ![483819359-c818e34e-4607-4dbe-b40a-c3fa42315c41](https://github.com/user-attachments/assets/4411577a-ae3f-444e-abdc-bcf51ffd88ce)
 
 
