@@ -239,6 +239,14 @@ Yes, i am having some issues trying to deploy the API
 - **What are you going to do this week?**  
 I will talk about this issue with the teacher and see how to solve it
 
+## Agustín Figueroa
+- **What did you achieve last week?**  
+I searched for the best colors for the website
+- **Are you having any issues?** 
+no
+- **What are you going to do this week?**    
+Implement visual changes
+
 ## Martín Valencia
 - **What did you achieve last week?**
 Preparing everything and separating
@@ -268,6 +276,14 @@ I improved and optimized the AI_API connection
 No, there is a lot of documentation outhere.
 - **What are you going to do this week?**  
 i will go to the next activity that is the logo and brand roules creation
+
+## Agustín Figueroa
+- **What did you achieve last week?**  
+I made visual changes to the sebsite
+- **Are you having any issues?** 
+no
+- **What are you going to do this week?**    
+A footer with links to an about us page and social media
 
 ## Martin Valencia
 - **What did you achieve last week?**
