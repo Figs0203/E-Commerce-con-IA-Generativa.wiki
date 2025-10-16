@@ -32,3 +32,7 @@
 # Weeklies
 
 https://github.com/Figs0203/E-Commerce-con-IA-Generativa/wiki/Weeklies-&-Retrospectives
+
+# Backlog
+
+https://github.com/users/Figs0203/projects/4
