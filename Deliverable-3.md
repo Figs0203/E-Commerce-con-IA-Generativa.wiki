@@ -35,5 +35,5 @@ https://github.com/Figs0203/E-Commerce-con-IA-Generativa/wiki/Weeklies-&-Retrosp
 
 # Backlog
 
-https://github.com/users/Figs0203/projects/4
-https://github.com/Figs0203/E-Commerce-con-IA-Generativa/issues
+- https://github.com/users/Figs0203/projects/4
+- https://github.com/Figs0203/E-Commerce-con-IA-Generativa/issues
