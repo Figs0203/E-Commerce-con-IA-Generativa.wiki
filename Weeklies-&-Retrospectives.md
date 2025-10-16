@@ -175,7 +175,7 @@ I made the components diagram for the project
 - **Are you having any issues?**  
 None
 - **What are you going to do this week?**  
-Start ti develop new functions in the project
+Starting developing new functions in the project
 
 ## Agustín Figueroa
 - **What did you achieve last week?**  
@@ -248,6 +248,15 @@ A lot of coupling, the other components are very coupled.
 - **What are you going to do this week?**  
 Continue separating the products component
 
+## Samuel Llano Madrigal 
+- **What did you achieve last week?** 
+I edited with my team the corrected diagrams  
+- **Are you having any issues?**  
+None
+- **What are you going to do this week?**  
+starting the logic for the new wishlist with buy options
+
+
 
 # Weekly #7
 ## Juan Andrés Young
@@ -265,3 +274,11 @@ Still Working on making products its own app
 More communication regarding which items correspond to which application
 - **What are you going to do this week?**  
 Work on separating this app product as its own component.
+
+## Samuel Llano Madrigal 
+- **What did you achieve last week?** 
+I insvestigated how to do the new wishlist
+- **Are you having any issues?**  
+How to develop the new wishlist
+- **What are you going to do this week?**  
+Develop the new wishlist
