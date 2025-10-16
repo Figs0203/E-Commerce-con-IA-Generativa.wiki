@@ -8,7 +8,8 @@
 
 ## Deployment Diagram
 
-<img width="4307" height="2598" alt="Component Diagram E-commerce AI (5)" src="https://github.com/user-attachments/assets/d5c518d1-3413-4707-bbf7-bedf6d5dfcf9" />
+
+<img width="3960" height="3863" alt="Component Diagram E-commerce AI (6)" src="https://github.com/user-attachments/assets/2fa4afc3-5b67-42b5-b7cb-bc59fa2f68a2" />
 
 
 
