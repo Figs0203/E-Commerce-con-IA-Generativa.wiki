@@ -207,6 +207,7 @@ I think i need to start to contribute more in the project and finish the deploy 
 
 ## Samuel Llano Madrigal 
 - **What did you achieve last week?**   
+
 I created the wishlist function  
 - **Are you having any issues?**  
 Thinking about how to edit the code
@@ -250,6 +251,7 @@ Continue separating the products component
 
 ## Samuel Llano Madrigal 
 - **What did you achieve last week?** 
+
 I edited with my team the corrected diagrams  
 - **Are you having any issues?**  
 None
@@ -277,6 +279,7 @@ Work on separating this app product as its own component.
 
 ## Samuel Llano Madrigal 
 - **What did you achieve last week?** 
+
 I insvestigated how to do the new wishlist
 - **Are you having any issues?**  
 How to develop the new wishlist
