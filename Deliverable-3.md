@@ -6,6 +6,11 @@
 
 <img width="1800" height="760" alt="491985769-19eadb0e-e554-4606-8927-43d1e295dcf9 (1)" src="https://github.com/user-attachments/assets/33d8ce92-8d5e-45bf-918d-fa3f3a607106" />
 
+## Deployment Diagram
+
+<img width="4300" height="1970" alt="Component Diagram E-commerce AI (4)" src="https://github.com/user-attachments/assets/7a4a340e-7e9f-40de-9aff-b071e4598fef" />
+
+
 ## Data Model
 
 ![483819359-c818e34e-4607-4dbe-b40a-c3fa42315c41](https://github.com/user-attachments/assets/4411577a-ae3f-444e-abdc-bcf51ffd88ce)
