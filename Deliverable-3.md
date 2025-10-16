@@ -21,3 +21,9 @@
 
 
 ## _Vende mas, escribe menos_
+
+-------------
+
+# Weeklies
+
+https://github.com/Figs0203/E-Commerce-con-IA-Generativa/wiki/Weeklies-&-Retrospectives
