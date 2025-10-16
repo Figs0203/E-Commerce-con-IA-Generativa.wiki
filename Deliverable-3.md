@@ -8,7 +8,8 @@
 
 ## Deployment Diagram
 
-<img width="1031" height="667" alt="image" src="https://github.com/user-attachments/assets/1fe91de5-e2d4-445b-aa88-3fab71af127f" />
+<img width="1216" height="605" alt="image" src="https://github.com/user-attachments/assets/11710f3b-59c3-43de-8acf-3c7cee7a5f15" />
+
 
 
 
