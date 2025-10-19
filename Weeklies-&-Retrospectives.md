@@ -301,3 +301,30 @@ I insvestigated how to do the new wishlist
 How to develop the new wishlist
 - **What are you going to do this week?**  
 Develop the new wishlist
+
+
+#  Sprint Retrospective – DELIVERY 3
+
+##  What went well
+- **Wiki & Documentation**  
+  - The team was able to structure the components of the project in a better way and do improvements thanks to the teacher's correctionss in the project and diagrams
+
+- **Technical Progress**  
+  - We improve the process of uploading the images, now you can do a mass upload of images
+- **Team Collaboration**  
+  - This time the roles where everyone focus on their parts but in the AI_API part every one needed to know what was happening with the AI
+---
+
+## What could be improved
+- The system started to fail (after we were shure the day before it was working perfectly)
+
+---
+
+## Action Items for Next Sprint
+1. Fix the system
+2. This time we will need to have finished the component separation
+
+---
+
+## Conclusion
+The team achieved a lot and it is almost finished, the problem with the Lightninh AI that is not working is was really bad but if we fix it it is just a matter of time to divide i by the components.
