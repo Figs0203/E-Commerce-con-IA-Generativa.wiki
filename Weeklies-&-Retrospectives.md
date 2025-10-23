@@ -328,3 +328,14 @@ Develop the new wishlist
 
 ## Conclusion
 The team achieved a lot and it is almost finished, the problem with the Lightninh AI that is not working is was really bad but if we fix it it is just a matter of time to divide i by the components.
+
+
+# Weekly #15
+
+## Juan Andrés Young
+- **What did you achieve last week?**
+  I am still searching how to fix the lightning AI connection that is broken
+- **Are you having any issues?**  
+  The connection is still broken
+- **What are you going to do this week?**  
+  Try to fix it or see if it is really an error from Lightning AI
