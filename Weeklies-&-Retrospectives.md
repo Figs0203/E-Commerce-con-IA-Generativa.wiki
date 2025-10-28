@@ -339,3 +339,13 @@ The team achieved a lot and it is almost finished, the problem with the Lightnin
   The connection is still broken
 - **What are you going to do this week?**  
   Try to fix it or see if it is really an error from Lightning AI
+
+# Weekly #16
+
+## Juan Andrés Young
+- **What did you achieve last week?**
+  I fixed the lightning AI connection
+- **Are you having any issues?**  
+  No, the project is finish.
+- **What are you going to do this week?**  
+  Maybe polish some things or try to see simple and interesting things to implement
