@@ -37,3 +37,7 @@ https://github.com/Figs0203/E-Commerce-con-IA-Generativa/wiki/Weeklies-&-Retrosp
 
 - https://github.com/users/Figs0203/projects/4
 - https://github.com/Figs0203/E-Commerce-con-IA-Generativa/issues
+
+#Video
+
+https://www.canva.com/design/DAG39Cg_9ZU/3H_meCbgPiUHgHc-GlN8YQ/edit?utm_content=DAG39Cg_9ZU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
