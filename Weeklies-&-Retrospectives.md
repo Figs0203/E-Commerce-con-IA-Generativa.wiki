@@ -349,3 +349,14 @@ The team achieved a lot and it is almost finished, the problem with the Lightnin
   No, the project is finish.
 - **What are you going to do this week?**  
   Maybe polish some things or try to see simple and interesting things to implement
+
+# Weekly #17
+## Juan Andrés Young
+- **What did you achieve last week?**
+  I made improvements in usability for the page
+- **Are you having any issues?**  
+  No, the project is finish.
+- **What are you going to do this week?**  
+  Deploy the project or at least advance a little
+
+# Retrospective
