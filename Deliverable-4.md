@@ -25,6 +25,15 @@
 
 # Usability analysis 
 
+| Comment / Observation | Possible Improvement Action | Improvement Implementation (Yes / No) |
+|------------------------|-----------------------------|------------------------------------|
+| There is not much contact information on the page, such as location or phone numbers. | Even if this is a development page, users found it inconvenient that there was no contact information at all. | No |
+| It is difficult for users to find the button to create products due to the number of steps required to reach it. | Add a "Create Product" button on the home page. | No |
+| It is not completely clear to users that they can use AI to improve the product upload process. | Add a title or message at the top of both product creation forms explaining that AI can assist in the process. | No |
+| The price is shown in USD instead of pesos, so when users enter prices, the values appear much higher than intended. | Although this may be complex, we could add a configuration dropdown that lets users choose their preferred currency. | No |
+| There are too many options in the user dropdown menu on the navigation bar, which the average user is likely to overlook. | Move some options to the main navigation bar instead of keeping them all in the dropdown. | No |
+| Products could be better organized by categories without requiring users to use the filter. | Change the product display on the home page to include category organization. | No |
+
 # Repo
 
 [REPO LINK](https://github.com/Figs0203/E-Commerce-con-IA-Generativa.git)
