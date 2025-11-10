@@ -39,8 +39,8 @@
 
 [REPO LINK](https://github.com/Figs0203/E-Commerce-con-IA-Generativa.git)
 
-# Video
-
+# Video (pitch and solution with product owner feedback)
+[Video_link](https://youtu.be/GC1P-gup7fE)
 # Backlog
 
 # Weekly (el link está configurado para ir a la weekly 15)
