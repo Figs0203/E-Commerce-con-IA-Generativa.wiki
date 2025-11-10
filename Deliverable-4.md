@@ -43,7 +43,8 @@
 [Video_link](https://youtu.be/GC1P-gup7fE)
 
 # Backlog
-[](https://github.com/users/Figs0203/projects/5)
+[Backlog](https://github.com/users/Figs0203/projects/5)
+
 # Weekly (el link está configurado para ir a la weekly 15)
 [Weeklys](https://github.com/Figs0203/E-Commerce-con-IA-Generativa/wiki/Weeklies-&-Retrospectives#weekly-15)
 
