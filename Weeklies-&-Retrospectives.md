@@ -384,6 +384,3 @@ Not yet.
 Help with whatever is needed.
 
 # Retrospective
-
-# Video
-https://youtu.be/9O7TsdAm9SY
