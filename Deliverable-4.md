@@ -43,7 +43,7 @@
 
 # Backlog
 
-# Weekly
+# Weekly (el link está configurado para ir a la weekly 15)
 [Weeklys](https://github.com/Figs0203/E-Commerce-con-IA-Generativa/wiki/Weeklies-&-Retrospectives#weekly-15)
 
 # Retrospective
