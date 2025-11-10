@@ -15,6 +15,7 @@
 
 
 # Deployment view
+<img width="1330" height="653" alt="deployFinalVersion" src="https://github.com/user-attachments/assets/4535bd3a-b8fa-406f-a98d-4d992a13cc82" />
 
 
 # Implementation view
