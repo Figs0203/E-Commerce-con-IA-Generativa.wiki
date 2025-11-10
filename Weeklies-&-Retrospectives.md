@@ -340,6 +340,14 @@ The team achieved a lot and it is almost finished, the problem with the Lightnin
 - **What are you going to do this week?**  
   Try to fix it or see if it is really an error from Lightning AI
 
+## Martin Valencia
+- **What did you achieve last week?**
+I separated correctly the users component from the product component
+- **Are you having any issues?**  
+No
+- **What are you going to do this week?**  
+Help my teammates to separate the whishlist component
+
 # Weekly #16
 
 ## Juan Andrés Young
@@ -350,6 +358,14 @@ The team achieved a lot and it is almost finished, the problem with the Lightnin
 - **What are you going to do this week?**  
   Maybe polish some things or try to see simple and interesting things to implement
 
+## Martin Valencia
+- **What did you achieve last week?**
+I separated other stuff from the products component
+- **Are you having any issues?**  
+Not yet.
+- **What are you going to do this week?**  
+Work on the deployment diagrams.
+
 # Weekly #17
 ## Juan Andrés Young
 - **What did you achieve last week?**
@@ -358,5 +374,13 @@ The team achieved a lot and it is almost finished, the problem with the Lightnin
   No, the project is finish.
 - **What are you going to do this week?**  
   Deploy the project or at least advance a little
+
+## Martin Valencia
+- **What did you achieve last week?**
+Im still makeing diagrams and helping with the deployment.
+- **Are you having any issues?**  
+Not yet.
+- **What are you going to do this week?**  
+Help with whatever is needed.
 
 # Retrospective
