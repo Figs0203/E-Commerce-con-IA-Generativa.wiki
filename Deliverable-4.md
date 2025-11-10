@@ -41,7 +41,7 @@
 [REPO LINK](https://github.com/Figs0203/E-Commerce-con-IA-Generativa.git)
 
 # Video (pitch and solution with product owner feedback)
-[Video_link](https://youtu.be/GC1P-gup7fE)
+https://youtu.be/9O7TsdAm9SY
 
 # Backlog
 [Backlog](https://github.com/users/Figs0203/projects/5)
